@@ -13,31 +13,17 @@
 
 </div>
 
-
-
 ---
-
-
 
 # 🚀 Awesome Business Impact & Risk Analytics
 
-
-
 > 🌟 A curated directory of leading enterprise Business Impact Analysis (BIA), Business Continuity Management (BCM), Integrated Risk & GRC platforms, Digital Experience / Business Observability suites, open-source GRC & risk registers, service dependency topology mappers, and incident response frameworks for **Operational Resilience**, **RTO/RPO Modeling**, and **Real-Time Revenue Impact Quantification**.
-
-
 
 ---
 
-
-
 ## 📌 Overview
 
-
-
 As enterprise resilience mandates (**DORA**, **ISO 22301**, **NIS2**, **SEC Cyber Disclosure Rules**) require organizations to connect technical infrastructure outages directly to financial loss, SLA penalties, and critical business processes, **Business Impact & Risk Analytics** unifies **Business Continuity Management (BCM / GRC)** with **Real-Time Business Observability**.
-
-
 
 This repository tracks the end-to-end business impact analysis, resilience, and risk analytics stack:
 
@@ -47,71 +33,37 @@ This repository tracks the end-to-end business impact analysis, resilience, and 
 
 - 📑 **Resilience & Risk Standards**: Global continuity and risk frameworks (`ISO 22301`, `ISO 31000`, `NIST OSCAL`, `DORA`, `RTO / RPO / MTPD`, `OpenTelemetry Semantic Conventions`) enabling automated dependency mapping and quantified risk scoring.
 
-
-
 ---
-
-
 
 ## 📑 Table of Contents
 
-
-
 - [💡 What is Business Impact & Risk Analytics?](#-what-is-business-impact--risk-analytics)
-
 - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-
   - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-
 - [📈 Star History](#-star-history)
-
 - [💖 Support](#-support)
-
 - [🤝 How to Contribute](#-how-to-contribute)
-
 - [⚖️ Disclaimer](#️-disclaimer)
 
-
-
 ---
-
-
 
 ## 💡 What is Business Impact & Risk Analytics?
 
-
-
 | Discipline / Layer | Core Metrics & Models | Primary Focus |
-
 |:---|:---|:---|
-
 | **Business Impact Analysis (BIA) & BCM** | `RTO`, `RPO`, `MTPD`, Dependency Trees | 🏢 Identifying critical business processes, quantifying financial/reputational loss per hour of downtime, and orchestrating disaster recovery playbooks (`ISO 22301`). |
-
 | **Business Observability & Revenue Impact** | Conversion Funnel, Dollar-at-Risk & Topology | 📈 Correlating microservice latency, errors, and infrastructure failures directly to lost checkout revenue, affected VIP customers, and SLA breaches (`Dynatrace`, `AppDynamics`). |
-
 | **Open-Source GRC & Dependency Graphs** | Risk Registers, `OSCAL` & Asset Topology | 🛠️ Self-hosting enterprise risk registers (`CISO Assistant`, `Eramba`, `SimpleRisk`) and auto-discovering cloud/service blast radius (`Cartography`, `SkyWalking`). |
 
-
-
 ---
-
-
 
 ## 📊 Sector Overview & Market Dynamics
 
-
-
 > The global Governance, Risk & Compliance (GRC), Business Continuity Management (BCM), and Business Observability market exceeds **$25 billion** annually and is converging around **real-time operational resilience** (accelerated by EU **DORA** and **NIS2** regulations). The sector is **moderately fragmented**—rather than winner-take-all—split between specialized BCM/GRC platforms (**ServiceNow**, **Noggin**) and enterprise APM/business observability leaders (**Cisco AppDynamics**, **Datadog**, **Dynatrace**, **New Relic**), alongside a growing ecosystem of open-source risk and dependency analytics tools.
 
-
-
 ---
-
-
 
 ## ☁️ SaaS / Hosted Platforms
 
@@ -120,21 +72,13 @@ This repository tracks the end-to-end business impact analysis, resilience, and 
 Below is a detailed comparison of commercial SaaS platforms for Business Impact Analysis (BIA), Business Continuity Management (BCM), Enterprise Risk/GRC, and Business Observability. Companies are **sorted by size (market cap/valuation/revenue, descending)**:
 
 
-
 | Product | Company Size (Market Cap / Valuation / Revenue) | Focus & Core Features | Risk / Impact Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-
 |:---|:---|:---|:---|:---|:---|
-
 | **[Cisco AppDynamics (Business iQ)](https://appdynamics.com)** | **~$230B+ Parent Market Cap** (NASDAQ: CSCO; $53B+ Cisco annual revenue) | 🔷 Enterprise APM and **Business iQ** platform correlating application performance, infrastructure health, and user journeys directly to real-time revenue and conversion metrics. | Real-time business transaction monitoring, revenue-at-risk & release impact analytics | Starts **~$6/CPU-core/month** (Infrastructure) to **$60/CPU-core/month** (APM/Business iQ) | **15-day free trial** with full access to APM and Business iQ dashboards |
-
 | **[ServiceNow (BCM & IRM)](https://servicenow.com)** | **~$180B+ Market Cap** (NYSE: NOW; $10.5B+ annual revenue) | 🟢 Enterprise **Business Continuity Management (BCM)** and Integrated Risk Management (IRM) built on the Now Platform with CMDB-linked BIA, crisis recovery, and resilience testing. | Automated BIA dependency mapping, RTO/RPO modeling, crisis command & operational resilience | Starts **~$125/user/month** (IRM Standard; ~$60,000+/yr enterprise floor) | **Free Personal Developer Instance** (**ServiceNow PDI**, 10-day inactivity limit) for testing BCM/IRM workflows |
-
 | **[Motorola Solutions (Noggin)](https://noggin.io)** | **~$75B+ Parent Market Cap** (NYSE: MSI; acquired Noggin in 2024) | 🚨 Integrated **Business Continuity, Crisis Management, and Operational Resilience** platform unifying BIA, incident response, emergency mass notifications, and physical/cyber risk. | ISO 22301 BIA templates, crisis command center, continuity plans & resilience exercises | Starts **~$48,000–$50,000+/year** (~$75,000 AUD/yr baseline enterprise setup) | **Guided enterprise trial/demo** (no permanent free tier; time-limited POC upon request) |
-
 | **[Datadog (Digital Experience & Watchdog)](https://datadoghq.com)** | **~$40B+ Market Cap** (NASDAQ: DDOG; $2.6B+ annual revenue) | 🐶 Cloud-scale observability platform connecting service maps, RUM user sessions, SLO error budgets, and Watchdog AI anomaly detection to business KPIs and outage impact. | Service dependency maps, user-impact quantification, SLO burn-rate & incident management | APM starts **$31/host/month**; RUM starts **$1.50/1K sessions** | **Permanent Free Tier** (Core infrastructure up to 5 hosts, 1-day metric retention) + **14-day full free trial** |
-
 | **[Dynatrace (Business Analytics & Davis AI)](https://dynatrace.com)** | **~$16B+ Market Cap** (NYSE: DT; $1.6B+ annual revenue) | ⚡ AI-powered observability and **Business Impact Analysis** platform using **Smartscape** topology and **Davis AI** to automatically calculate exact user and revenue impact of outages. | Automatic Smartscape dependency graph, causal AI root-cause, real-time business impact & DORA | Starts **~$0.08/hour per 8 GiB host** (Full-Stack DPS) | **15-day free trial** with full Smartscape topology, Davis AI, and Business Analytics |
-
 | **[New Relic (Pathpoint & APM)](https://newrelic.com)** | **~$6.5B+ Acquisition** (Acquired by Francisco Partners & TPG for $6.5B) | 🌐 All-in-one observability platform featuring **New Relic Pathpoint** to map technical telemetry (`APM`, `RUM`, `Synthetics`) onto end-to-end business stages and financial impact. | Business stage health modeling, service maps, SLO tracking, and incident intelligence | **$0/month** (100GB/mo + 1 Full user); **$49/month** Core user + **$0.30/GB** | **Permanent Free Tier** (100GB/month ingest and 1 Full Platform user forever) |
 
 ---
