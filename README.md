@@ -1,28 +1,15 @@
-# Awesome-Business-Impact-Risk-Analytics
+# Awesome Business Impact & Risk Analytics
 
-## Top Business Impact & Risk Analytics Ecosystem
-
-
+![Awesome Business Impact & Risk Analytics](assets/banner.svg)
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Impact-Risk-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-Impact-Risk-Analytics/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-Impact-Risk-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-Impact-Risk-Analytics/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -118,7 +105,7 @@ This repository tracks the end-to-end business impact analysis, resilience, and 
 
 
 
-> The global Governance, Risk & Compliance (GRC), Business Continuity Management (BCM), and Business Observability market exceeds **$25 billion** annually and is converging around **real-time operational resilience** (accelerated by EU **DORA** and **NIS2** regulations). While **ServiceNow**, **Archer**, **Fusion Risk Management**, and **LogicGate** anchor formal BIA registers and third-party risk workflows, APM and observability leaders (**Dynatrace**, **Cisco AppDynamics**, **Datadog**, **New Relic**) quantify live dollar-per-minute outage impact—and open-source projects like **CISO Assistant**, **Eramba**, **Cartography**, and **SigNoz** empower teams to self-host risk and dependency analytics.
+> The global Governance, Risk & Compliance (GRC), Business Continuity Management (BCM), and Business Observability market exceeds **$25 billion** annually and is converging around **real-time operational resilience** (accelerated by EU **DORA** and **NIS2** regulations). The sector is **moderately fragmented**—rather than winner-take-all—split between specialized BCM/GRC platforms (**ServiceNow**, **Noggin**) and enterprise APM/business observability leaders (**Cisco AppDynamics**, **Datadog**, **Dynatrace**, **New Relic**), alongside a growing ecosystem of open-source risk and dependency analytics tools.
 
 
 
@@ -149,3 +136,39 @@ Below is a detailed comparison of commercial SaaS platforms for Business Impact 
 | **[Dynatrace (Business Analytics & Davis AI)](https://dynatrace.com)** | **~$16B+ Market Cap** (NYSE: DT; $1.6B+ annual revenue) | ⚡ AI-powered observability and **Business Impact Analysis** platform using **Smartscape** topology and **Davis AI** to automatically calculate exact user and revenue impact of outages. | Automatic Smartscape dependency graph, causal AI root-cause, real-time business impact & DORA | Starts **~$0.08/hour per 8 GiB host** (Full-Stack DPS) | **15-day free trial** with full Smartscape topology, Davis AI, and Business Analytics |
 
 | **[New Relic (Pathpoint & APM)](https://newrelic.com)** | **~$6.5B+ Acquisition** (Acquired by Francisco Partners & TPG for $6.5B) | 🌐 All-in-one observability platform featuring **New Relic Pathpoint** to map technical telemetry (`APM`, `RUM`, `Synthetics`) onto end-to-end business stages and financial impact. | Business stage health modeling, service maps, SLO tracking, and incident intelligence | **$0/month** (100GB/mo + 1 Full user); **$49/month** Core user + **$0.30/GB** | **Permanent Free Tier** (100GB/month ingest and 1 Full Platform user forever) |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Below is a curated list of open-source Business Impact Analysis (BIA), GRC, service dependency mapping, and observability repositories, **sorted by GitHub stars (descending)**:
+
+| Project | Stars | Category & Core Capabilities | License |
+|:---|:---|:---|:---|
+| **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** | [![Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers) | 🟢 Self-hosted uptime monitoring, status pages, and multi-channel incident alerting for SLA tracking | MIT |
+| **[SigNoz](https://github.com/SigNoz/signoz)** | [![Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers) | 📊 OpenTelemetry-native APM, distributed tracing, and metrics for correlating latency/errors to business impact | Apache-2.0 / ELv2 |
+| **[Apache SkyWalking](https://github.com/apache/skywalking)** | [![Stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers) | 🌌 Distributed application performance monitoring and service dependency topology mapping | Apache-2.0 |
+| **[Jaeger](https://github.com/jaegertracing/jaeger)** | [![Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers) | 🔍 End-to-end distributed tracing for root-cause analysis and microservice blast-radius investigation | Apache-2.0 |
+| **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** | [![Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) | 📡 Vendor-neutral telemetry pipeline for collecting traces, metrics, and logs powering business observability | Apache-2.0 |
+| **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)** | [![Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers) | 🛡️ Open-source GRC, risk register, BIA, and compliance management (`ISO 27001`, `DORA`, `NIS2`, `ISO 22301`) | MIT / AGPL-3.0 |
+| **[Cartography](https://github.com/cartography-cncf/cartography)** | [![Stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers) | 🗺️ CNCF infrastructure & cloud asset graph (Neo4j) for mapping technical dependencies and blast radius | Apache-2.0 |
+| **[TheHive](https://github.com/TheHive-Project/TheHive)** | [![Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers) | 🐝 Scalable Security Incident Response Platform (SIRP) for coordinating crisis and cyber-resilience workflows | AGPL-3.0 |
+| **[Kiali](https://github.com/kiali/kiali)** | [![Stars](https://img.shields.io/github/stars/kiali/kiali?style=social&color=white)](https://github.com/kiali/kiali/stargazers) | 🕸️ Service mesh observability console visualizing real-time service topology, traffic flow, and health | Apache-2.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Impact-Risk-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Impact-Risk-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Business Impact & Risk Analytics**! 🙏
+
+If you found this curated directory helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute new tools, frameworks, or pricing updates via Pull Request
+- 📢 **Share** it with your SRE, GRC, and operational resilience teams
+- ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)

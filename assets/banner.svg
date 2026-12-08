@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111a36"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="210" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;910;960" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;180;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Telemetry / Risk Pulse Line (Background) -->
+  <polyline points="0,255 180,255 230,220 270,275 310,240 480,240 530,205 570,265 615,245 840,245 890,210 935,270 980,245 1200,245"
+            fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite"/>
+  </polyline>
+
+  <!-- Foreground Title & Subtitle -->
+  <g transform="translate(600, 125)" text-anchor="middle">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Business Impact &amp; Risk Analytics
+    </text>
+    <rect x="-180" y="18" width="360" height="3" rx="2" fill="url(#accentGrad)"/>
+    <text x="0" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      BIA • Business Continuity (BCM) • Operational Resilience • Real-Time Revenue Impact
+    </text>
+  </g>
+
+  <!-- Bottom Feature Pills -->
+  <g transform="translate(600, 278)" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+    <rect x="-335" y="-14" width="130" height="24" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="-270" y="2" fill="#7dd3fc">RTO / RPO / MTPD</text>
+
+    <rect x="-185" y="-14" width="150" height="24" rx="12" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="-110" y="2" fill="#a5b4fc">DORA &amp; ISO 22301</text>
+
+    <rect x="-15" y="-14" width="160" height="24" rx="12" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="65" y="2" fill="#6ee7b7">Business Observability</text>
+
+    <rect x="165" y="-14" width="165" height="24" rx="12" fill="#0f172a" stroke="#f472b6" stroke-opacity="0.5"/>
+    <text x="247" y="2" fill="#f9a8d4">Open-Source GRC</text>
+  </g>
+</svg>
