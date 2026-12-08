@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Impact-Risk-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-Impact-Risk-Analytics/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Impact-Risk-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-Impact-Risk-Analytics/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-Impact-Risk-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Business-Impact-Risk-Analytics/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
@@ -85,9 +85,9 @@ Below is a detailed comparison of commercial SaaS platforms for Business Impact 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Below is a curated list of open-source Business Impact Analysis (BIA), GRC, service dependency mapping, and observability repositories, **sorted by GitHub stars (descending)**:
+Below is a curated list of open-source Business Impact Analysis (BIA), GRC, service dependency mapping, and observability repositories, **sorted by GitHub_Stars (descending)**:
 
-| Project | Stars | Category & Core Capabilities | License |
+| Project | GitHub_Stars | Category & Core Capabilities | License |
 |:---|:---|:---|:---|
 | **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** | [![Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers) | 🟢 Self-hosted uptime monitoring, status pages, and multi-channel incident alerting for SLA tracking | MIT |
 | **[SigNoz](https://github.com/SigNoz/signoz)** | [![Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers) | 📊 OpenTelemetry-native APM, distributed tracing, and metrics for correlating latency/errors to business impact | Apache-2.0 / ELv2 |
@@ -116,3 +116,12 @@ If you found this curated directory helpful:
 - 🍴 **Fork** and contribute new tools, frameworks, or pricing updates via Pull Request
 - 📢 **Share** it with your SRE, GRC, and operational resilience teams
 - ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Business-Impact-Risk-Analytics&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Business-Impact-Risk-Analytics_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Business-Impact-Risk-Analytics_growth.svg">
+  </picture>
+</a>
